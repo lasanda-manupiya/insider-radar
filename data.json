@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16T17:54:19+00:00",
+ "generated": "2026-12-17T14:14:05+00:00",
  "demo": false,
  "window_days": 30,
  "min_insiders": 3,
  "stats": {
   "buys": 2646,
   "sells": 14132,
-  "days": 87,
+  "days": 88,
   "filings": 25965
  },
  "clusters": [
