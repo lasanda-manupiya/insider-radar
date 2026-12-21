@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T13:46:41+00:00",
+ "generated": "2026-12-21T17:16:47+00:00",
  "demo": false,
  "window_days": 30,
  "min_insiders": 3,
  "stats": {
   "buys": 2646,
   "sells": 14132,
-  "days": 89,
+  "days": 90,
   "filings": 25965
  },
  "clusters": [
@@ -384,38 +384,6 @@
     "most senior buyer is CEO (+12)",
     "one insider lifted their holding 216% (+15)",
     "all buys inside 0 days (+8)"
-   ],
-   "flags": {}
-  },
-  {
-   "cik": "1865506",
-   "ticker": "ZEO",
-   "name": "Zeo Energy Corp.",
-   "n_insiders": 2,
-   "n_trades": 2,
-   "total": 16436.1512,
-   "first": "2026-11-18",
-   "last": "2026-12-02",
-   "span_days": 14,
-   "planned": false,
-   "buyers": [
-    {
-     "name": "Ellis Charles Arthur",
-     "title": "Senior Vice President of Sales"
-    },
-    {
-     "name": "Bush Neil",
-     "title": "Director"
-    }
-   ],
-   "insider_type": "unknown",
-   "last_close": null,
-   "score": 44,
-   "why": [
-    "2 separate insiders buying (+16)",
-    "most senior buyer is senior officer (+9)",
-    "one insider lifted their holding 423329% (+15)",
-    "buys clustered within 14 days (+4)"
    ],
    "flags": {}
   },
