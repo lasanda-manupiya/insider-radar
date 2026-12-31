@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T15:00:27+00:00",
+ "generated": "2026-12-31T15:13:53+00:00",
  "demo": false,
  "window_days": 30,
  "min_insiders": 3,
  "stats": {
   "buys": 2646,
   "sells": 14132,
-  "days": 97,
+  "days": 98,
   "filings": 25965
  },
  "clusters": [
@@ -62,11 +62,11 @@
    "ticker": "PLBY",
    "name": "Playboy, Inc.",
    "n_insiders": 4,
-   "n_trades": 8,
-   "total": 2710447.4588,
-   "first": "2026-11-30",
+   "n_trades": 4,
+   "total": 1300025.3516,
+   "first": "2026-12-01",
    "last": "2026-12-01",
-   "span_days": 1,
+   "span_days": 0,
    "planned": false,
    "buyers": [
     {
@@ -88,48 +88,12 @@
    ],
    "insider_type": "unknown",
    "last_close": null,
-   "score": 49,
+   "score": 48,
    "why": [
     "4 separate insiders buying (+32)",
     "most senior buyer is director (+5)",
-    "all buys inside 1 days (+8)",
-    "$2,710,447 committed (+4)"
-   ],
-   "flags": {}
-  },
-  {
-   "cik": "1132651",
-   "ticker": "ATLO",
-   "name": "AMES NATIONAL CORP",
-   "n_insiders": 3,
-   "n_trades": 3,
-   "total": 19385.725,
-   "first": "2026-11-30",
-   "last": "2026-12-01",
-   "span_days": 1,
-   "planned": false,
-   "buyers": [
-    {
-     "name": "Johnson Dan E",
-     "title": "Insider"
-    },
-    {
-     "name": "Swartz Kevin L",
-     "title": "Director"
-    },
-    {
-     "name": "Cassabaum Michelle R",
-     "title": "Director"
-    }
-   ],
-   "insider_type": "unknown",
-   "last_close": null,
-   "score": 39,
-   "why": [
-    "3 separate insiders buying (+24)",
-    "most senior buyer is director (+5)",
-    "one insider lifted their holding 13% (+2)",
-    "all buys inside 1 days (+8)"
+    "all buys inside 0 days (+8)",
+    "$1,300,025 committed (+3)"
    ],
    "flags": {}
   },
@@ -168,41 +132,6 @@
     "all buys inside 0 days (+8)"
    ],
    "flags": {}
-  },
-  {
-   "cik": "1127371",
-   "ticker": "CWBC",
-   "name": "Community West Bancshares",
-   "n_insiders": 3,
-   "n_trades": 4,
-   "total": 120911.25,
-   "first": "2026-11-30",
-   "last": "2026-12-14",
-   "span_days": 14,
-   "planned": false,
-   "buyers": [
-    {
-     "name": "LIVINGSTON SHANNON R",
-     "title": "EXECUTIVE VICE PRESIDENT"
-    },
-    {
-     "name": "CAGLE DAWN M",
-     "title": "EXECUTIVE VICE PRESIDENT"
-    },
-    {
-     "name": "BARTLEIN ROBERT",
-     "title": "Director"
-    }
-   ],
-   "insider_type": "unknown",
-   "last_close": null,
-   "score": 37,
-   "why": [
-    "3 separate insiders buying (+24)",
-    "most senior buyer is senior officer (+9)",
-    "buys clustered within 14 days (+4)"
-   ],
-   "flags": {}
   }
  ],
  "emerging_clusters": [
@@ -239,70 +168,6 @@
    "flags": {}
   },
   {
-   "cik": "1574085",
-   "ticker": "BHR",
-   "name": "Braemar Hotels & Resorts Inc.",
-   "n_insiders": 2,
-   "n_trades": 4,
-   "total": 107001.95,
-   "first": "2026-11-30",
-   "last": "2026-12-01",
-   "span_days": 1,
-   "planned": false,
-   "buyers": [
-    {
-     "name": "Haiman Robert G.",
-     "title": "Chief Legal Officer"
-    },
-    {
-     "name": "Coe Justin",
-     "title": "CFO and CAO"
-    }
-   ],
-   "insider_type": "unknown",
-   "last_close": null,
-   "score": 48,
-   "why": [
-    "2 separate insiders buying (+16)",
-    "most senior buyer is CFO (+15)",
-    "one insider lifted their holding 57% (+9)",
-    "all buys inside 1 days (+8)"
-   ],
-   "flags": {}
-  },
-  {
-   "cik": "1627282",
-   "ticker": "CWD",
-   "name": "CaliberCos Inc.",
-   "n_insiders": 2,
-   "n_trades": 2,
-   "total": 14125.7,
-   "first": "2026-11-30",
-   "last": "2026-12-01",
-   "span_days": 1,
-   "planned": false,
-   "buyers": [
-    {
-     "name": "Taylor Lawrence X. III",
-     "title": "Director"
-    },
-    {
-     "name": "GERBER WILLIAM J",
-     "title": "Director"
-    }
-   ],
-   "insider_type": "unknown",
-   "last_close": null,
-   "score": 44,
-   "why": [
-    "2 separate insiders buying (+16)",
-    "most senior buyer is director (+5)",
-    "one insider lifted their holding 3840% (+15)",
-    "all buys inside 1 days (+8)"
-   ],
-   "flags": {}
-  },
-  {
    "cik": "1520006",
    "ticker": "MTDR",
    "name": "Matador Resources Co",
@@ -331,38 +196,6 @@
     "most senior buyer is CEO (+12)",
     "one insider lifted their holding 41% (+6)",
     "all buys inside 1 days (+8)"
-   ],
-   "flags": {}
-  },
-  {
-   "cik": "1901037",
-   "ticker": "NONE",
-   "name": "Stellus Private Credit BDC",
-   "n_insiders": 2,
-   "n_trades": 2,
-   "total": 83113.28,
-   "first": "2026-11-30",
-   "last": "2026-11-30",
-   "span_days": 0,
-   "planned": false,
-   "buyers": [
-    {
-     "name": "Huskinson W. Todd",
-     "title": "CFO, CCO and Secretary"
-    },
-    {
-     "name": "Ladd Robert T.",
-     "title": "CEO and President"
-    }
-   ],
-   "insider_type": "unknown",
-   "last_close": null,
-   "score": 41,
-   "why": [
-    "2 separate insiders buying (+16)",
-    "most senior buyer is CFO (+15)",
-    "one insider lifted their holding 12% (+2)",
-    "all buys inside 0 days (+8)"
    ],
    "flags": {}
   },
@@ -432,37 +265,6 @@
    "flags": {}
   },
   {
-   "cik": "1072627",
-   "ticker": "KWY",
-   "name": "KINGSWAY Corp",
-   "n_insiders": 2,
-   "n_trades": 2,
-   "total": 4058.34,
-   "first": "2026-11-30",
-   "last": "2026-11-30",
-   "span_days": 0,
-   "planned": false,
-   "buyers": [
-    {
-     "name": "Fitzgerald John Taylor Maloney",
-     "title": "President and CEO"
-    },
-    {
-     "name": "Hansen Kent A",
-     "title": "CFO & EVP"
-    }
-   ],
-   "insider_type": "unknown",
-   "last_close": null,
-   "score": 39,
-   "why": [
-    "2 separate insiders buying (+16)",
-    "most senior buyer is CFO (+15)",
-    "all buys inside 0 days (+8)"
-   ],
-   "flags": {}
-  },
-  {
    "cik": "1315399",
    "ticker": "PKBK",
    "name": "PARKE BANCORP, INC.",
@@ -521,38 +323,6 @@
    "why": [
     "2 separate insiders buying (+16)",
     "most senior buyer is CEO (+12)",
-    "all buys inside 0 days (+8)"
-   ],
-   "flags": {}
-  },
-  {
-   "cik": "2048951",
-   "ticker": "TMS",
-   "name": "Teamshares Inc",
-   "n_insiders": 2,
-   "n_trades": 3,
-   "total": 453015.44,
-   "first": "2026-11-30",
-   "last": "2026-11-30",
-   "span_days": 0,
-   "planned": false,
-   "buyers": [
-    {
-     "name": "Shiiba Kevin Rikio",
-     "title": "Chief Technology Officer"
-    },
-    {
-     "name": "Moore Evan Charles",
-     "title": "Director"
-    }
-   ],
-   "insider_type": "unknown",
-   "last_close": null,
-   "score": 34,
-   "why": [
-    "2 separate insiders buying (+16)",
-    "most senior buyer is officer (+7)",
-    "one insider lifted their holding 19% (+3)",
     "all buys inside 0 days (+8)"
    ],
    "flags": {}
@@ -685,33 +455,33 @@
    "flags": {}
   },
   {
-   "cik": "1928446",
-   "ticker": "GRNT",
-   "name": "Granite Ridge Resources, Inc.",
+   "cik": "1132651",
+   "ticker": "ATLO",
+   "name": "AMES NATIONAL CORP",
    "n_insiders": 2,
    "n_trades": 2,
-   "total": 60753.340000000004,
-   "first": "2026-11-30",
-   "last": "2026-12-11",
-   "span_days": 11,
+   "total": 12755.725,
+   "first": "2026-12-01",
+   "last": "2026-12-01",
+   "span_days": 0,
    "planned": false,
    "buyers": [
     {
-     "name": "MCCARTNEY JOHN",
+     "name": "Swartz Kevin L",
      "title": "Director"
     },
     {
-     "name": "Miller Matthew Reade",
+     "name": "Cassabaum Michelle R",
      "title": "Director"
     }
    ],
    "insider_type": "unknown",
    "last_close": null,
-   "score": 25,
+   "score": 29,
    "why": [
     "2 separate insiders buying (+16)",
     "most senior buyer is director (+5)",
-    "buys clustered within 11 days (+4)"
+    "all buys inside 0 days (+8)"
    ],
    "flags": {}
   }
