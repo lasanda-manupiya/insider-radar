@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T15:13:53+00:00",
+ "generated": "2027-01-01T15:45:40+00:00",
  "demo": false,
  "window_days": 30,
  "min_insiders": 3,
  "stats": {
   "buys": 2646,
   "sells": 14132,
-  "days": 98,
+  "days": 99,
   "filings": 25965
  },
  "clusters": [
@@ -58,46 +58,6 @@
    "flags": {}
   },
   {
-   "cik": "1803914",
-   "ticker": "PLBY",
-   "name": "Playboy, Inc.",
-   "n_insiders": 4,
-   "n_trades": 4,
-   "total": 1300025.3516,
-   "first": "2026-12-01",
-   "last": "2026-12-01",
-   "span_days": 0,
-   "planned": false,
-   "buyers": [
-    {
-     "name": "Docler Holding S.a r.l.",
-     "title": "Director"
-    },
-    {
-     "name": "Byborg Enterprises S.A.",
-     "title": "Director"
-    },
-    {
-     "name": "Million S.a r.l.",
-     "title": "Director"
-    },
-    {
-     "name": "Gattyan Gyorgy",
-     "title": "Director"
-    }
-   ],
-   "insider_type": "unknown",
-   "last_close": null,
-   "score": 48,
-   "why": [
-    "4 separate insiders buying (+32)",
-    "most senior buyer is director (+5)",
-    "all buys inside 0 days (+8)",
-    "$1,300,025 committed (+3)"
-   ],
-   "flags": {}
-  },
-  {
    "cik": "1901637",
    "ticker": "USCB",
    "name": "USCB FINANCIAL HOLDINGS, INC.",
@@ -135,38 +95,6 @@
   }
  ],
  "emerging_clusters": [
-  {
-   "cik": "1332349",
-   "ticker": "BKD",
-   "name": "Brookdale Senior Living Inc.",
-   "n_insiders": 2,
-   "n_trades": 2,
-   "total": 556310.0,
-   "first": "2026-12-01",
-   "last": "2026-12-01",
-   "span_days": 0,
-   "planned": false,
-   "buyers": [
-    {
-     "name": "FIORAVANTI MARK",
-     "title": "Director"
-    },
-    {
-     "name": "Stengle Nikolas W",
-     "title": "Chief Executive Officer"
-    }
-   ],
-   "insider_type": "unknown",
-   "last_close": null,
-   "score": 51,
-   "why": [
-    "2 separate insiders buying (+16)",
-    "most senior buyer is CEO (+12)",
-    "one insider lifted their holding 216% (+15)",
-    "all buys inside 0 days (+8)"
-   ],
-   "flags": {}
-  },
   {
    "cik": "1520006",
    "ticker": "MTDR",
@@ -420,68 +348,6 @@
     "2 separate insiders buying (+16)",
     "most senior buyer is director (+5)",
     "all buys inside 1 days (+8)"
-   ],
-   "flags": {}
-  },
-  {
-   "cik": "40417",
-   "ticker": "GAM",
-   "name": "GENERAL AMERICAN INVESTORS CO INC",
-   "n_insiders": 2,
-   "n_trades": 3,
-   "total": 251466.73,
-   "first": "2026-12-01",
-   "last": "2026-12-11",
-   "span_days": 10,
-   "planned": false,
-   "buyers": [
-    {
-     "name": "DAVIDSON SPENCER",
-     "title": "Insider"
-    },
-    {
-     "name": "Majmudar Anang K.",
-     "title": "Senior Vice-President"
-    }
-   ],
-   "insider_type": "unknown",
-   "last_close": null,
-   "score": 29,
-   "why": [
-    "2 separate insiders buying (+16)",
-    "most senior buyer is senior officer (+9)",
-    "buys clustered within 10 days (+4)"
-   ],
-   "flags": {}
-  },
-  {
-   "cik": "1132651",
-   "ticker": "ATLO",
-   "name": "AMES NATIONAL CORP",
-   "n_insiders": 2,
-   "n_trades": 2,
-   "total": 12755.725,
-   "first": "2026-12-01",
-   "last": "2026-12-01",
-   "span_days": 0,
-   "planned": false,
-   "buyers": [
-    {
-     "name": "Swartz Kevin L",
-     "title": "Director"
-    },
-    {
-     "name": "Cassabaum Michelle R",
-     "title": "Director"
-    }
-   ],
-   "insider_type": "unknown",
-   "last_close": null,
-   "score": 29,
-   "why": [
-    "2 separate insiders buying (+16)",
-    "most senior buyer is director (+5)",
-    "all buys inside 0 days (+8)"
    ],
    "flags": {}
   }
